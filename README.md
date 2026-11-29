@@ -38,10 +38,9 @@ Several form submissions with positive and negative feedback. Each run created a
 - Log every reply and its status to a Google Sheet for tracking.
 
 ## Screenshots
-<img width="1117" height="216" alt="Screenshot 2026-11-27 130357" src="https://github.com/user-attachments/assets/7cfc758f-82d2-42f8-8d46-ccc7cade723c" />
-<img width="1606" height="766" alt="Screenshot 2026-11-27 130341" src="https://github.com/user-attachments/assets/3d41dde7-c313-4d73-95aa-39b9b9fb37f9" />
 <img width="533" height="602" alt="Screenshot 2026-11-27 130307" src="https://github.com/user-attachments/assets/395c0d83-c246-4e56-bf76-e1dff650757a" />
-
+<img width="1606" height="766" alt="Screenshot 2026-11-27 130341" src="https://github.com/user-attachments/assets/3d41dde7-c313-4d73-95aa-39b9b9fb37f9" />
+<img width="1117" height="216" alt="Screenshot 2026-11-27 130357" src="https://github.com/user-attachments/assets/7cfc758f-82d2-42f8-8d46-ccc7cade723c" />
 
 ## Author
 Jenish Godson | AI & Data Science graduate, Dubai
