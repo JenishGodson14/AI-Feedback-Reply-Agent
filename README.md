@@ -45,4 +45,4 @@ Several form submissions with positive and negative feedback. Each run created a
 
 ## Author
 Jenish Godson | AI & Data Science graduate, Dubai
-godson1814@gmail.com | linkedin.com/in/jenish-godson-1814ga      
+godson1814@gmail.com | https://www.linkedin.com/in/jenish-godson-1814ga/      
